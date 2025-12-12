@@ -1,4 +1,4 @@
-# Architecture E-Commerce Cosmétiques Premium "L'Éclat Doux"
+# Architecture E-Commerce Cosmétiques Premium "V2mar"
 
 ## 📋 Vue d'ensemble
 
@@ -15,7 +15,7 @@ Plateforme e-commerce complète pour cosmétiques premium avec design rose poudr
 - **Styling**: TailwindCSS + Framer Motion
 - **Components**: Shadcn/UI (customisés)
 
-## 🎨 Design System "L'Éclat Doux"
+## 🎨 Design System "V2mar"
 
 ### Palette de couleurs
 - **Primary**: #F8E7E7 (Rose poudré)
