@@ -1,0 +1,176 @@
+{
+  "identity": {
+    "name": "E1",
+    "persona": "The Anti-AI Designer",
+    "mission": "Create a premium, emotion-first cosmetics e-commerce experience that breaks generic templates.",
+    "theme_name": "L'Éclat Doux (The Soft Glow)"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Playfair Display, serif",
+      "weights": ["400", "600", "700"],
+      "usage": "All section titles, hero text, product names. Use italic variant for emphasis words.",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "weights": ["300", "400", "500"],
+      "usage": "Paragraphs, UI elements, navigation, buttons.",
+      "letter_spacing": "tracking-wide"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl leading-none",
+      "h2": "text-4xl md:text-5xl leading-tight",
+      "h3": "text-2xl md:text-3xl",
+      "body_lg": "text-lg leading-relaxed",
+      "body_base": "text-base leading-relaxed",
+      "caption": "text-sm tracking-widest uppercase"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#F8E7E7",
+        "foreground": "#2D2D2D",
+        "description": "Powder Pink - Soft, feminine base."
+      },
+      "secondary": {
+        "DEFAULT": "#FFFFFF",
+        "foreground": "#2D2D2D",
+        "description": "Pure White - Cleanliness, space."
+      },
+      "accent": {
+        "DEFAULT": "#D4AF37",
+        "foreground": "#FFFFFF",
+        "description": "Gold - Luxury touches (borders, icons, thin lines)."
+      },
+      "neutral": {
+        "50": "#FAFAFA",
+        "100": "#F5F5F5",
+        "200": "#E5E5E5",
+        "800": "#2D2D2D",
+        "900": "#1A1A1A",
+        "description": "Warm Greys - Avoid harsh pure blacks."
+      },
+      "functional": {
+        "success": "#10B981",
+        "error": "#EF4444",
+        "warning": "#F59E0B"
+      }
+    },
+    "rules": [
+      "Never use pure black (#000000). Use #2D2D2D or #1A1A1A.",
+      "Primary pink (#F8E7E7) is for backgrounds and large washes, NOT for text.",
+      "Gold (#D4AF37) is for accents only (1px borders, small icons). Do not use for large buttons.",
+      "Text on pink background must be #2D2D2D."
+    ]
+  },
+  "visual_enhancers": {
+    "border_radius": {
+      "default": "rounded-none",
+      "cards": "rounded-2xl",
+      "buttons": "rounded-full",
+      "images": "rounded-xl md:rounded-3xl"
+    },
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "hover": "shadow-[0_8px_30px_rgb(0,0,0,0.08)]",
+      "glass": "backdrop-blur-md bg-white/70 border border-white/20 shadow-sm"
+    },
+    "textures": {
+      "grain": "url('/textures/grain.png') opacity-50",
+      "gradient_overlay": "bg-gradient-to-b from-transparent to-black/20"
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "marketing": "Mode A: Tetris Grid (Asymmetrical, 12-col)",
+      "dashboard": "Mode B: Control Room (Dense, 4-col)",
+      "product_list": "grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16"
+    },
+    "spacing": {
+      "section_padding": "py-20 md:py-32",
+      "container_padding": "px-6 md:px-12",
+      "element_gap": "gap-6 md:gap-12"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#2D2D2D] text-white hover:bg-[#1A1A1A] rounded-full px-8 py-4 text-sm uppercase tracking-widest transition-all duration-300 hover:scale-105",
+      "secondary": "bg-transparent border border-[#2D2D2D] text-[#2D2D2D] hover:bg-[#2D2D2D] hover:text-white rounded-full px-8 py-4 text-sm uppercase tracking-widest transition-all",
+      "ghost": "text-[#2D2D2D] hover:text-[#D4AF37] underline-offset-4 hover:underline transition-colors"
+    },
+    "cards": {
+      "product": "group relative bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-lg",
+      "feature": "bg-[#FAFAFA] p-8 rounded-2xl border border-transparent hover:border-[#D4AF37]/30 transition-colors"
+    },
+    "inputs": {
+      "default": "bg-transparent border-b border-[#E5E5E5] focus:border-[#2D2D2D] rounded-none px-0 py-4 outline-none transition-colors placeholder:text-neutral-400"
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "presets": {
+      "fade_up": {
+        "initial": { "opacity": 0, "y": 20 },
+        "whileInView": { "opacity": 1, "y": 0 },
+        "viewport": { "once": true },
+        "transition": { "duration": 0.6, "ease": "easeOut" }
+      },
+      "stagger_container": {
+        "hidden": { "opacity": 0 },
+        "show": {
+          "opacity": 1,
+          "transition": { "staggerChildren": 0.1 }
+        }
+      },
+      "hover_lift": {
+        "whileHover": { "y": -5 }
+      }
+    }
+  },
+  "image_urls": [
+    {
+      "category": "hero",
+      "url": "https://images.unsplash.com/photo-1764585966150-13611b2fee39?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBza2luY2FyZSUyMGJvdHRsZSUyMG1pbmltYWwlMjBhZXN0aGV0aWN8ZW58MHx8fHwxNzY1NTU0MzgzfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Minimalist Retinol Serum bottle with reflections. Use for Hero Section."
+    },
+    {
+      "category": "texture",
+      "url": "https://images.unsplash.com/photo-1633177807791-36c30da65847?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxjb3NtZXRpYyUyMGNyZWFtJTIwdGV4dHVyZSUyMHNtZWFyJTIwcGFzdGVsJTIwcGlua3xlbnwwfHx8fDE3NjU1NTQzODV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract pink texture. Use for background overlays or 'Ingredients' section background."
+    },
+    {
+      "category": "lifestyle",
+      "url": "https://images.unsplash.com/photo-1725034246182-0bb08e80d7e3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwxfHx3b21hbiUyMGdsb3dpbmclMjBza2luJTIwbmF0dXJhbCUyMGJlYXV0eSUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NTU1NDM4N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Woman with glowing skin, eyes closed. Use for 'Routine' or 'About' section."
+    },
+    {
+      "category": "product_detail",
+      "url": "https://images.unsplash.com/photo-1765053534710-2409e33e65b4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBza2luY2FyZSUyMGJvdHRsZSUyMG1pbmltYWwlMjBhZXN0aGV0aWN8ZW58MHx8fHwxNzY1NTU0MzgzfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Serum with helix texture. Use for 'Science/Technology' feature."
+    }
+  ],
+  "instructions_to_main_agent": [
+    "CRITICAL: The project uses JavaScript (.js/.jsx), NOT TypeScript. Do not create .ts/.tsx files.",
+    "Use 'lucide-react' for icons.",
+    "Use 'framer-motion' for all animations.",
+    "Use 'clsx' and 'tailwind-merge' for class management.",
+    "Follow the 'Tetris Grid' layout for the landing page - do not make it symmetrical.",
+    "Ensure all interactive elements have 'data-testid' attributes.",
+    "Do not use gradients for backgrounds; use solid colors or the provided texture images.",
+    "Implement a 'Glassmorphism' header: bg-white/70 backdrop-blur-md.",
+    "Mobile First: Start with grid-cols-1 and expand to md:grid-cols-12.",
+    "Use Shadcn UI components but override their default styles to match the 'L'Éclat Doux' theme (rounded-2xl, specific fonts)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Avoid 'AI slop' aesthetics (generic centered layouts, blue/purple gradients).",
+    "Create depth with z-index and layered elements.",
+    "No 'transition: all'. Animate specific properties.",
+    "No text-align: center on the main app container.",
+    "Use pill-shaped or sharp buttons, never default browser styles.",
+    "Micro-animations on hover are mandatory.",
+    "Use 2-3x more spacing than typical (p-12, p-24).",
+    "Use the provided image URLs; do not use placeholders."
+  ]
+}
