@@ -290,7 +290,7 @@ ADDITIONAL_PRODUCTS = [
         "faq": [],
         "rating": 4.5,
         "reviews_count": 98,
-        "seo_title": "Gommage Enzymatique Visage | L'Éclat Doux",
+        "seo_title": "Gommage Enzymatique Visage | V2mar",
         "seo_description": "Gommage doux aux enzymes de papaye. Exfoliation sans grains pour une peau lisse.",
         "active": True,
         "featured": False
@@ -312,7 +312,7 @@ ADDITIONAL_PRODUCTS = [
         "faq": [],
         "rating": 4.4,
         "reviews_count": 145,
-        "seo_title": "Sérum Croissance Cils Naturel | L'Éclat Doux",
+        "seo_title": "Sérum Croissance Cils Naturel | V2mar",
         "seo_description": "Sérum fortifiant pour cils et sourcils. Résultats en 6 semaines.",
         "active": True,
         "featured": False
@@ -334,7 +334,7 @@ ADDITIONAL_PRODUCTS = [
         "faq": [],
         "rating": 4.6,
         "reviews_count": 167,
-        "seo_title": "Crème Contour Yeux Anti-Cernes | L'Éclat Doux",
+        "seo_title": "Crème Contour Yeux Anti-Cernes | V2mar",
         "seo_description": "Contour des yeux à la caféine. Décongestionne et illumine le regard.",
         "active": True,
         "featured": False
@@ -356,7 +356,7 @@ ADDITIONAL_PRODUCTS = [
         "faq": [],
         "rating": 4.7,
         "reviews_count": 221,
-        "seo_title": "Brume Hydratante Eau de Rose Bio | L'Éclat Doux",
+        "seo_title": "Brume Hydratante Eau de Rose Bio | V2mar",
         "seo_description": "Brume visage 100% naturelle. Hydrate et fixe le maquillage.",
         "active": True,
         "featured": False
@@ -378,7 +378,7 @@ ADDITIONAL_PRODUCTS = [
         "faq": [],
         "rating": 4.8,
         "reviews_count": 89,
-        "seo_title": "Coffret Pinceaux Maquillage Vegan | L'Éclat Doux",
+        "seo_title": "Coffret Pinceaux Maquillage Vegan | V2mar",
         "seo_description": "Set de 5 pinceaux professionnels en poils synthétiques. Pochette incluse.",
         "active": True,
         "featured": False
@@ -602,8 +602,8 @@ REVIEWS_SEED = [
 USERS_SEED = [
     {
         "user_id": "user_admin",
-        "email": "admin@eclat-doux.com",
-        "name": "Admin L'Éclat Doux",
+        "email": "admin@v2mar.com",
+        "name": "Admin V2mar",
         "picture": "https://ui-avatars.com/api/?name=Admin&background=F8E7E7&color=2D2D2D",
         "role": "admin",
         "addresses": [],
