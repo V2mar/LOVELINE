@@ -7,7 +7,7 @@ const Legal = ({ page }) => {
       sections: [
         {
           title: 'Éditeur du site',
-          content: "L'Éclat Doux - Cosmétiques Premium\nSAS au capital de 50 000€\nSiège social : 12 rue de la Beauté, 75001 Paris\nSIRET : 123 456 789 00012\nTVA intracommunautaire : FR12 123456789"
+          content: "V2mar - Cosmétiques Premium\nSAS au capital de 50 000€\nSiège social : 12 rue de la Beauté, 75001 Paris\nSIRET : 123 456 789 00012\nTVA intracommunautaire : FR12 123456789"
         }
       ]
     },
@@ -16,7 +16,7 @@ const Legal = ({ page }) => {
       sections: [
         {
           title: 'Article 1 - Objet',
-          content: "Les présentes conditions générales de vente s'appliquent à toutes les ventes conclues sur le site Internet L'Éclat Doux."
+          content: "Les présentes conditions générales de vente s'appliquent à toutes les ventes conclues sur le site Internet V2mar."
         },
         {
           title: 'Article 2 - Prix',
