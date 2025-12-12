@@ -46,7 +46,7 @@ const Home = () => {
             L'Éclat qui sommeille en vous
           </h1>
           <p className="text-lg md:text-xl text-white/90 mb-12 max-w-2xl mx-auto leading-relaxed">
-            Découvrez nos cosmétiques bio & vegan pour révéler la beauté naturelle de votre peau.
+            Découvrez nos cosmétiques pour révéler la beauté naturelle de votre peau.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
