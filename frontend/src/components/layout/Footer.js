@@ -10,10 +10,10 @@ const Footer = () => {
           {/* Brand */}
           <div className="col-span-1">
             <h3 className="text-2xl mb-4" style={{ fontFamily: 'Playfair Display, serif' }}>
-              L'Éclat Doux
+              V2mar
             </h3>
             <p className="text-sm text-charcoal/80 leading-relaxed mb-6">
-              Cosmétiques premium pour sublimer votre beauté naturelle. Bio, vegan, made with love.
+              Cosmétiques premium pour sublimer votre beauté naturelle. Made with love.
             </p>
             <div className="flex space-x-4">
               <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-charcoal hover:text-gold transition-colors">
@@ -74,7 +74,7 @@ const Footer = () => {
 
         <div className="border-t border-charcoal/10 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-sm text-charcoal/60">
-            © 2025 L'Éclat Doux. Tous droits réservés.
+            © 2025 V2mar. Tous droits réservés.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <Link to="/confidentialite" className="text-sm text-charcoal/60 hover:text-gold transition-colors">

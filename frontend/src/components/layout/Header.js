@@ -24,7 +24,7 @@ const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
             <div className="text-2xl font-bold" style={{ fontFamily: 'Playfair Display, serif' }}>
-              L'Éclat Doux
+              V2mar
             </div>
           </Link>
 
