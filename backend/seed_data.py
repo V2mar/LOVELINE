@@ -92,7 +92,7 @@ PRODUCTS_SEED = [
         ],
         "rating": 4.8,
         "reviews_count": 247,
-        "seo_title": "Sérum Vitamine C Bio | L'Éclat Doux Cosmétiques",
+        "seo_title": "Sérum Vitamine C Bio | V2mar Cosmétiques",
         "seo_description": "Découvrez notre sérum illuminateur à la vitamine C pure. Peau éclatante et unifiée. Livraison gratuite dès 50€.",
         "active": True,
         "featured": True
@@ -139,7 +139,7 @@ PRODUCTS_SEED = [
         ],
         "rating": 4.6,
         "reviews_count": 189,
-        "seo_title": "Mascara Volume Waterproof | L'Éclat Doux",
+        "seo_title": "Mascara Volume Waterproof | V2mar",
         "seo_description": "Mascara volume intense waterproof. Regard spectaculaire 24h. Livraison express disponible.",
         "active": True,
         "featured": True
@@ -178,7 +178,7 @@ PRODUCTS_SEED = [
         ],
         "rating": 4.7,
         "reviews_count": 156,
-        "seo_title": "Masque Argile Rose Bio | L'Éclat Doux",
+        "seo_title": "Masque Argile Rose Bio | V2mar",
         "seo_description": "Masque purifiant à l'argile rose bio. Peau nette et apaisée. Formule vegan naturelle.",
         "active": True,
         "featured": True
@@ -225,7 +225,7 @@ PRODUCTS_SEED = [
         ],
         "rating": 4.9,
         "reviews_count": 312,
-        "seo_title": "Huile de Jojoba Pure Bio | L'Éclat Doux",
+        "seo_title": "Huile de Jojoba Pure Bio | V2mar",
         "seo_description": "Huile de jojoba 100% pure et bio. Multi-usage visage et cheveux. Pressée à froid.",
         "active": True,
         "featured": True
@@ -264,7 +264,7 @@ PRODUCTS_SEED = [
         ],
         "rating": 4.8,
         "reviews_count": 203,
-        "seo_title": "Crème de Nuit Anti-Âge Bio | L'Éclat Doux",
+        "seo_title": "Crème de Nuit Anti-Âge Bio | V2mar",
         "seo_description": "Crème de nuit régénérante au rétinol végétal. Peau repulpée et éclatante au réveil.",
         "active": True,
         "featured": False
