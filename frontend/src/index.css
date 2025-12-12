@@ -90,7 +90,7 @@
   
   /* Cards */
   .product-card {
-    @apply group relative bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-lg;
+    @apply relative bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-lg;
   }
   
   .feature-card {
