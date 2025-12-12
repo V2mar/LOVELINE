@@ -43,7 +43,7 @@ db = client[os.environ['DB_NAME']]
 STRIPE_API_KEY = os.environ.get('STRIPE_API_KEY', 'sk_test_emergent')
 
 # Create the main app without a prefix
-app = FastAPI(title="L'Éclat Doux API", version="1.0.0")
+app = FastAPI(title="V2mar API", version="1.0.0")
 
 # Create a router with the /api prefix
 api_router = APIRouter(prefix="/api")
